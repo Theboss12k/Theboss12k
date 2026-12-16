@@ -2,7 +2,9 @@
 
 ## About me
 
-I’m a mechanical engineer and data analyst working on robotics and autonomous systems. My projects connect mechanical design with simulation, motion planning, and the tools operators use to make decisions. I start with the engineering goal, then use AI where it can help.
+I build full-stack applications and applied AI tools, mainly with Java and Spring Boot, React, Python and PostgreSQL. I’m a data analyst at GE Vernova, where I designed and deployed an LLM workflow that cut an internal document process from over 40 hours to under 4.
+
+My background is in mechanical engineering, so many of my own projects are software for robotics: fleet monitoring, simulation and motion planning. I start with the problem and the people who have it, then use AI where it can help.
 
 [Interactive portfolio](https://theboss12k.github.io/) · Includes project demos and animated models from my CAD assemblies.
 
@@ -21,4 +23,4 @@ I work with Python, Java, C/C++, SQL, and MATLAB. My interests include path plan
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/paramesh-sriram-17121a230/)
-- [Email](mailto:parameshsriram2002@gmail.com)
+- [Email](mailto:parameshsriram2020@gmail.com)
